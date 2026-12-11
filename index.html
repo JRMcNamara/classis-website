@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classis | Komatsu excavator dry hire, South East Queensland</title>
+<meta name="claude:search" content="Website for Classis, an excavator dry hire company for civil contractors in South East Queensland. A short marketing page: what Classis supplies to a civil project, hire for the length of the project, hiring against owning, how it fits a contractor's purchasing, the area served and a short job enquiry form. Also called a plant hire site or equipment hire page.">
+<meta name="description" content="Komatsu excavator dry hire for civil projects in South East Queensland, 1.8 t to 14 t. Tell us about the job and we supply the excavator for as long as the project needs it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one short page that ends in a phone call. The first screen is a blue field with the three-bar mark cut large across it and the offer set in display type. Below it the page answers a contractor's questions in order: what do I tell you, what do I get, for how long, why hire it, how does it fit my purchasing, do you cover my site. Left aligned throughout. */
+:root{
+  color-scheme:light;
+  --blue:#1E46C8; --blue-deep:#17389F;
+  --basalt:#1B1F24; --gravel:#5B636E;
+  --concrete:#DDE0E4; --paper:#F3F4F6; --white:#FFFFFF;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--white);color:var(--basalt);font:17px/1.55 var(--body)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.2vw,78px);line-height:1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.05}
+h3{font-size:26px;line-height:1.1;margin-bottom:12px}
+p{margin:0;max-width:62ch}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--concrete)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;min-height:68px;padding-top:8px;padding-bottom:8px}
+.lockup{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--basalt)}
+.lockup svg{width:30px;height:22px;color:var(--blue);flex:none}
+.lockup span{font:700 28px/1 var(--display);letter-spacing:.12em;text-transform:uppercase}
+.top .acts{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;justify-content:flex-end}
+.tel{font:600 22px/1 var(--display);color:var(--basalt);text-decoration:none;white-space:nowrap}
+.tel:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:var(--white);border:2px solid var(--blue);padding:12px 20px;font:600 16.5px var(--body);cursor:pointer;text-decoration:none;text-align:center}
+.btn:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
+.btn.small{padding:8px 14px;font-size:15px}
+.btn.light{background:var(--white);color:var(--blue);border-color:var(--white)}
+.btn.light:hover{background:var(--paper);border-color:var(--paper)}
+.btn.ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.7)}
+.btn.ghost:hover{background:rgba(255,255,255,.12);border-color:var(--white)}
+.btn.line{background:var(--white);color:var(--blue)}
+.btn.line:hover{background:var(--paper);border-color:var(--blue)}
+
+.hero{background:var(--blue);color:var(--white);position:relative;overflow:hidden}
+.hero .photo{position:absolute;right:0;top:0;height:100%;width:58%;object-fit:cover;object-position:50% 40%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,var(--blue) 0,var(--blue) 42%,rgba(30,70,200,.82) 52%,rgba(30,70,200,0) 78%)}
+.hero .wrap{position:relative;padding-top:clamp(56px,9vw,112px);padding-bottom:clamp(56px,9vw,104px)}
+.hero h1{max-width:11.5em}
+.hero p{font-size:clamp(18px,2vw,21px);line-height:1.45;margin-top:22px;max-width:27em}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+
+section{padding:68px 0}
+section.tint{background:var(--paper)}
+.intro{margin-top:14px;font-size:18px}
+
+.swap{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border-top:3px solid var(--blue)}
+.swap > div{padding:26px 34px 6px 0}
+.swap > div + div{padding-left:34px;padding-right:0;border-left:1px solid var(--concrete)}
+.swap ul,.fit{list-style:none;margin:0;padding:0}
+.swap li{padding:11px 0;border-top:1px solid var(--concrete)}
+.swap li:first-child{border-top:0;padding-top:0}
+
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:start}
+.split .points p{padding:14px 0;border-top:1px solid var(--concrete);max-width:none}
+.split .points p:last-child{border-bottom:1px solid var(--concrete)}
+
+.fit{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.fit li{padding:14px 0;border-top:1px solid var(--concrete)}
+.fit b{font-weight:600}
+
+.range{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;margin:34px 0 0;padding:0;list-style:none}
+.range li{border-bottom:3px solid var(--blue);background:var(--white)}
+.range img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:var(--white)}
+.range div{padding:10px 14px 14px}
+.range b{font:600 26px/1.1 var(--display);white-space:nowrap}
+.range span{font:500 18px/1.1 var(--display);color:var(--gravel);margin-left:8px;white-space:nowrap;display:inline-block}
+.range p{font-size:14.5px;color:var(--gravel);margin-top:4px}
+.note{font-size:14.5px;color:var(--gravel);margin-top:22px}
+.towns{font:600 clamp(24px,3vw,34px)/1.25 var(--display);color:var(--blue);max-width:none}
+
+.job{background:var(--basalt);color:var(--white)}
+.job .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:start}
+.job .side p{color:#D5D9DE;margin-top:16px}
+.job .side .tel{color:var(--white);font-size:38px;display:inline-block;margin-top:22px}
+.job .side .tel:hover{text-decoration:underline}
+form{background:var(--white);color:var(--basalt);padding:30px;border-top:5px solid var(--blue)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{margin-bottom:16px}
+label{display:block;font-size:14.5px;font-weight:500;color:var(--gravel);margin-bottom:5px}
+label i{font-style:normal;font-weight:400}
+input,select,textarea{width:100%;font:16.5px/1.4 var(--body);color:var(--basalt);background:var(--white);border:1.5px solid #9AA1AB;border-radius:0;padding:10px 11px}
+textarea{min-height:76px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.dur{display:grid;grid-template-columns:1fr 1.2fr;gap:8px}
+.err{color:#A3261B;font-size:15px;margin:4px 0 12px;font-weight:500}
+.out{margin-top:22px;border-top:1px solid var(--concrete);padding-top:20px}
+.out pre{white-space:pre-wrap;font:14.5px/1.5 ui-monospace,Consolas,monospace;background:var(--paper);padding:16px;margin:12px 0 14px;max-height:320px;overflow:auto}
+.out .actions{margin-top:0}
+.status{font-size:15px;color:var(--gravel);margin-top:10px}
+
+.company{padding:44px 0}
+.company .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.company h3{font-size:21px;margin-bottom:6px}
+.company p{font-size:15.5px;color:var(--gravel)}
+.company b{color:var(--basalt);font-weight:600}
+footer{border-top:1px solid var(--concrete);padding:20px 0 28px;font-size:14px;color:var(--gravel)}
+
+@media (max-width:860px){
+  section{padding:48px 0}
+  .swap,.split,.fit,.job .wrap,.company .wrap{grid-template-columns:1fr}
+  .swap > div{padding:22px 0 6px}
+  .swap > div + div{padding-left:0;border-left:0;border-top:3px solid var(--blue);margin-top:18px}
+  .split{gap:22px}
+  .job .wrap{gap:30px}
+  .hero .photo{width:100%;opacity:.28}
+  .hero .shade{display:none}
+  .range{grid-template-columns:1fr 1fr!important;gap:18px 14px!important}
+}
+@media (max-width:560px){
+  .row{grid-template-columns:1fr;gap:0}
+  form{padding:22px 18px}
+  .lockup span{font-size:24px}
+  .top .tel{font-size:19px}
+  .top .btn.small{padding:7px 10px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 44 32"><path fill="currentColor" d="M8 0h10l-8 32H0zM21 0h10l-8 32H13zM34 0h10l-8 32H26z"/></symbol></svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="lockup" href="#top" aria-label="Classis home"><svg viewBox="0 0 44 32" aria-hidden="true"><use href="#mark"/></svg><span>Classis</span></a>
+    <div class="acts">
+      <a class="tel" id="top-tel" hidden></a>
+      <a class="btn small" href="#job">Tell us about the job</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <img class="photo" src="img/hero.jpg" alt="Komatsu excavator digging on a site"><div class="shade"></div>
+  <div class="wrap">
+    <h1>Komatsu excavator dry hire for civil projects in South East Queensland</h1>
+    <p>We supply Komatsu excavators from 1.8 t to 14 t, specified for the job and on hire for as long as the project needs them.</p>
+    <div class="actions">
+      <a class="btn light" id="hero-call" hidden></a>
+      <a class="btn ghost" id="hero-job" href="#job">Tell us about the job</a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Tell us the job. We supply the excavator.</h2>
+    <p class="intro">You describe the work, and we put the right machine on your site.</p>
+    <div class="swap">
+      <div>
+        <h3>You tell us</h3>
+        <ul>
+          <li>The work the machine will do</li>
+          <li>The site</li>
+          <li>The start date</li>
+          <li>How long you need it</li>
+        </ul>
+      </div>
+      <div>
+        <h3>We supply</h3>
+        <ul>
+          <li>A Komatsu excavator of the size the work calls for, from 1.8 t to 14 t</li>
+          <li>The buckets and attachments the job needs</li>
+          <li>A tilt bucket and GPS grade control where the job calls for them</li>
+          <li>Delivery to site by float, and collection at off-hire</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <h2>Komatsu excavators, 1.8 t to 14 t</h2>
+    <p class="intro">Nine size classes. Tell us the work and the site, and we match the model, the buckets and the attachments to it.</p>
+    <ul class="range">
+      <li><img src="img/pc18.jpg" alt="Komatsu PC18MR-3 excavator" loading="lazy"><div><b>1.8 t</b><span>Komatsu PC18MR-3</span><p>Operating weight 1,855 kg<br>Bucket 0.044 m³</p></div></li>
+      <li><img src="img/pc25.jpg" alt="Komatsu PC25MR-5 excavator" loading="lazy"><div><b>2.5 t</b><span>Komatsu PC25MR-5</span><p>Operating weight 2,550 kg<br>Bucket 0.033 to 0.09 m³</p></div></li>
+      <li><img src="img/pc30.png" alt="Komatsu PC30MR-5 excavator" loading="lazy"><div><b>3 t</b><span>Komatsu PC30MR-5</span><p>Operating weight 3,150 kg<br>Bucket 0.09 m³</p></div></li>
+      <li><img src="img/pc35.jpg" alt="Komatsu PC35MR-5 excavator" loading="lazy"><div><b>3.5 t</b><span>Komatsu PC35MR-5</span><p>Operating weight 3,620 kg<br>Bucket 0.11 m³</p></div></li>
+      <li><img src="img/pc45.jpg" alt="Komatsu PC45MR-5 excavator" loading="lazy"><div><b>5 t</b><span>Komatsu PC45MR-5</span><p>Operating weight 4,980 kg<br>Bucket 0.14 m³</p></div></li>
+      <li><img src="img/pc55.jpg" alt="Komatsu PC55MR-5 excavator" loading="lazy"><div><b>5.5 t</b><span>Komatsu PC55MR-5</span><p>Operating weight 5,260 kg<br>Bucket 0.16 m³</p></div></li>
+      <li><img src="img/pc88.jpg" alt="Komatsu PC88MR-11 excavator" loading="lazy"><div><b>8.5 t</b><span>Komatsu PC88MR-11</span><p>Operating weight 8,480 to 8,720 kg<br>Bucket 0.09 to 0.28 m³</p></div></li>
+      <li><img src="img/pc130.png" alt="Komatsu PC130-8 excavator" loading="lazy"><div><b>13 t</b><span>Komatsu PC130-8</span><p>Operating weight 13,060 kg<br>Bucket 0.53 m³</p></div></li>
+      <li><img src="img/pc138.png" alt="Komatsu PC138US-8 excavator" loading="lazy"><div><b>14 t</b><span>Komatsu PC138US-8</span><p>Operating weight 14,700 kg<br>Bucket 0.53 m³</p></div></li>
+    </ul>
+    <p class="note">Operating weights and bucket capacities are Komatsu's published figures. Machine images: Komatsu.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>Hire for the length of the project</h2>
+    </div>
+    <div class="points">
+      <p>We hire for weeks or months.</p>
+      <p>We set the hire to your project programme. The machine is on your site for the stages that need it.</p>
+      <p>The machine stays on your project until you off-hire it.</p>
+      <p>We quote longer hires on the duration, so tell us how long the work runs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap split">
+    <div>
+      <h2>A machine for the project, without owning it</h2>
+      <p class="intro">A contractor that buys an excavator for one project carries it after the project ends. On hire, we carry it.</p>
+    </div>
+    <div class="points">
+      <p>You do not buy or finance the machine.</p>
+      <p>You do not do its scheduled servicing, register it or store it between projects.</p>
+      <p>You do not have to find it work or sell it when the project finishes.</p>
+      <p>You pay for the machine while it is on hire to your project.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How we fit your purchasing</h2>
+    <ul class="fit">
+      <li><b>Trade account.</b> Your company opens one account for all its projects.</li>
+      <li><b>Purchase order and job number.</b> Each hire is on a signed hire schedule against your order.</li>
+      <li><b>Plant verification.</b> We send the machine's documents ahead of delivery.</li>
+      <li><b>Condition report.</b> Your site contact signs it at delivery.</li>
+      <li><b>Servicing.</b> Your operator does the daily checks. We do the scheduled servicing.</li>
+      <li><b>Off-hire number.</b> You get one when you off-hire the machine.</li>
+      <li><b>Invoices.</b> Each invoice quotes your purchase order and job number.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap split">
+    <div>
+      <h2>Where we work</h2>
+      <p class="intro">We deliver to civil projects across South East Queensland.</p>
+    </div>
+    <p class="towns">Toowoomba, Ipswich, Brisbane, Lockyer Valley, Warwick, Dalby and the sites between them.</p>
+  </div>
+</section>
+
+<section class="job" id="job">
+  <div class="wrap">
+    <div class="side">
+      <h2>Tell us about the job</h2>
+      <p>James McNamara replies with a quote. For a first hire he sends the account application with it.</p>
+      <a class="tel" id="job-tel" hidden></a>
+    </div>
+    <form id="jobform" novalidate>
+      <div class="row">
+        <div class="f"><label for="name">Your name</label><input id="name" autocomplete="name" required></div>
+        <div class="f"><label for="company">Company</label><input id="company" autocomplete="organization" required></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel" required></div>
+        <div class="f"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="project">Project name</label><input id="project"></div>
+        <div class="f"><label for="site">Site location</label><input id="site" placeholder="Address, lot and plan, or nearest town" required></div>
+      </div>
+      <div class="f"><label for="work">The work the machine will do</label><textarea id="work" required></textarea></div>
+      <div class="row">
+        <div class="f"><label for="size">Machine size, if you know it <i>(optional)</i></label><input id="size"></div>
+        <div class="f"><label for="start">Start date</label><input id="start" type="date"></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="durn">Expected duration</label>
+          <div class="dur"><input id="durn" type="number" min="1" inputmode="numeric" aria-label="Number of weeks or months"><select id="duru" aria-label="Weeks or months"><option>weeks</option><option>months</option></select></div>
+        </div>
+        <div class="f"><label for="reqs">Site requirements <i>(optional)</i></label><input id="reqs" placeholder="Induction, plant verification, access"></div>
+      </div>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button class="btn" type="submit">Prepare enquiry</button>
+      <div class="out" id="out" hidden>
+        <h3>Your enquiry</h3>
+        <pre id="text" tabindex="0"></pre>
+        <div class="actions">
+          <a class="btn" id="mail" hidden>Send by email</a>
+          <button class="btn line" type="button" id="copy">Copy enquiry</button>
+        </div>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<div class="company">
+  <div class="wrap">
+    <div>
+      <h3>Contact</h3>
+      <p><b>James McNamara</b><br>Director<span id="co-phone" hidden><br></span><span id="co-email" hidden><br></span></p>
+      <p id="co-cap" hidden style="margin-top:8px"><a id="cap-link">Capability statement</a></p>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <p><b>Classis Group Pty Ltd</b><span id="co-acn" hidden><br>ACN </span><span id="co-abn" hidden><br>ABN </span></p>
+    </div>
+    <div>
+      <h3>Office</h3>
+      <p>120 Russell St<br>Toowoomba City QLD 4350</p>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">Classis Group Pty Ltd ABN 65 704 921 193, 120 Russell St, Toowoomba City QLD 4350</div></footer>
+
+<script>
+/* Fill these in. Anything left empty is hidden on the page. */
+const CONTACT = {
+  phone: "0416 734 080",
+  email: "james@classis.com.au",
+  acn: "704 921 193",
+  abn: "65 704 921 193",
+  capabilityUrl: "classis-capability-statement.pdf"
+};
+
+const el = id => document.getElementById(id);
+const telHref = "tel:" + CONTACT.phone.replace(/[^\d+]/g, "");
+
+if (CONTACT.phone) {
+  ["top-tel", "job-tel"].forEach(id => { const a = el(id); a.href = telHref; a.textContent = CONTACT.phone; a.hidden = false; });
+  const c = el("hero-call"); c.href = telHref; c.textContent = "Call James on " + CONTACT.phone; c.hidden = false;
+} else if (CONTACT.email) {
+  const c = el("hero-call"); c.href = "mailto:" + CONTACT.email; c.textContent = "Email James"; c.hidden = false;
+} else {
+  el("hero-job").className = "btn light";
+}
+[["co-phone", CONTACT.phone], ["co-email", CONTACT.email], ["co-acn", CONTACT.acn], ["co-abn", CONTACT.abn]].forEach(([id, v]) => {
+  if (v) { const s = el(id); s.append(v); s.hidden = false; }
+});
+if (CONTACT.capabilityUrl) { el("cap-link").href = CONTACT.capabilityUrl; el("co-cap").hidden = false; }
+
+const FIELDS = [
+  ["name", "Name"], ["company", "Company"], ["phone", "Phone"], ["email", "Email"],
+  ["project", "Project"], ["site", "Site location"], ["work", "Work the machine will do"],
+  ["size", "Machine size"], ["start", "Start date"], ["duration", "Expected duration"], ["reqs", "Site requirements"]
+];
+function val(id) {
+  if (id === "duration") { const n = el("durn").value.trim(); return n ? n + " " + el("duru").value : ""; }
+  if (id === "start") { const v = el("start").value; if (!v) return ""; const [y, m, d] = v.split("-"); return d + "/" + m + "/" + y; }
+  return el(id).value.trim();
+}
+function build() {
+  return "Excavator hire enquiry for Classis\n\n" + FIELDS.map(([id, label]) => label + ": " + (val(id) || "not given")).join("\n");
+}
+el("jobform").addEventListener("submit", e => {
+  e.preventDefault();
+  const missing = [["name", "your name"], ["company", "your company"], ["phone", "a phone number"], ["site", "the site location"], ["work", "the work the machine will do"]].filter(([id]) => !val(id));
+  const err = el("err");
+  if (missing.length) {
+    err.textContent = "Add " + missing.map(m => m[1]).join(", ") + " so James can quote.";
+    err.hidden = false; el(missing[0][0]).focus(); return;
+  }
+  err.hidden = true;
+  const text = build();
+  el("text").textContent = text;
+  const mail = el("mail");
+  if (CONTACT.email) {
+    mail.href = "mailto:" + CONTACT.email + "?subject=" + encodeURIComponent("Excavator hire enquiry: " + val("company")) + "&body=" + encodeURIComponent(text);
+    mail.hidden = false;
+  }
+  el("status").textContent = CONTACT.email ? "Enquiry prepared. Send it by email or copy it." : "Enquiry prepared. Copy it and send it to James.";
+  el("out").hidden = false;
+  el("out").scrollIntoView({ block: "nearest" });
+});
+el("copy").addEventListener("click", async () => {
+  const text = el("text").textContent;
+  try { await navigator.clipboard.writeText(text); el("status").textContent = "Enquiry copied."; }
+  catch (x) {
+    const r = document.createRange(); r.selectNodeContents(el("text")); const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    el("status").textContent = "Copy did not work here. The enquiry is selected: press Ctrl and C.";
+  }
+});
+</script>
+</body>
+</html>
